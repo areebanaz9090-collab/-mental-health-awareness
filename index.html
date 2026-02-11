@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental health Awareness </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Mental Health Awareness</h1>
+            <p class="subtitle">You Are Not Alone - Help is Available</p>
+            <div class="nav">
+                <button class="nav-btn active" onclick="showSection('home')">Home</button>
+                <button class="nav-btn" onclick="showSection('about')">About</button>
+                <button class="nav-btn" onclick="showSection('signs')">Warning Signs</button>
+                <button class="nav-btn" onclick="showSection('tips')">Self-Care Tips</button>
+                <button class="nav-btn" onclick="showSection('myths')">Myths & Facts</button>
+                <button class="nav-btn" onclick="showSection('resources')">Resources</button>
+                <button class="nav-btn" onclick="showSection('quiz')">Take Quiz</button>
+            </div>
+        </header>
+
+        <!-- Home Section -->
+        <div id="home" class="content-section active">
+            <h2>Welcome to Mental Health Awareness</h2>
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 2rem;">
+                Mental health is an essential part of our overall wellbeing. It affects how we think, feel, and act.
+                This website provides information, resources, and support for anyone seeking to understand or improve
+                their mental health.
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                Whether you're looking for information about mental health conditions, seeking help for yourself or a
+                loved one,
+                or simply want to learn more about maintaining good mental health, you're in the right place.
+            </p>
+
+            <div class="emergency-box">
+                <h3>🚨 Crisis Support - Help is Available 24/7</h3>
+                <p><strong>If you're in crisis or need immediate support:</strong></p>
+                <ul>
+                    <li>📞 <strong>National Suicide Prevention Lifeline:</strong> 988 (US)</li>
+                    <li>📞 <strong>Crisis Text Line:</strong> Text HOME to 741741</li>
+                    <li>📞 <strong>International Association for Suicide Prevention:</strong> <a
+                            href="https://www.iasp.info/resources/Crisis_Centres/" target="_blank">Find your country's
+                            helpline</a></li>
+                    <li>🆘 <strong>Emergency Services:</strong> Call 911 or go to your nearest emergency room</li>
+                    <li>💬 Talk to someone you trust - a friend, family member, or counselor</li>
+                </ul>
+            </div>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>💚 What is Mental Health?</h3>
+                    <p>Mental health includes our emotional, psychological, and social well-being. It affects how we
+                        think, feel, and act, determining how we handle stress, relate to others, and make choices.</p>
+                </div>
+                <div class="card">
+                    <h3>🌟 Why It Matters</h3>
+                    <p>Good mental health helps us cope with life's challenges, build strong relationships, maintain
+                        physical health, and make meaningful contributions to our communities.</p>
+                </div>
+                <div class="card">
+                    <h3>🤝 For Everyone</h3>
+                    <p>Mental health is important at every stage of life. Anyone can experience mental health challenges
+                        - seeking help is a sign of strength, not weakness.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div id="about" class="content-section">
+            <h2>Understanding Mental Health</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>🧠 Common Mental Health Conditions</h3>
+                    <p><strong>Depression:</strong> Persistent feelings of sadness, hopelessness, and loss of interest
+                        in activities</p>
+                    <p><strong>Anxiety Disorders:</strong> Excessive worry, fear, or nervousness that interferes with
+                        daily life</p>
+                    <p><strong>Bipolar Disorder:</strong> Extreme mood swings including emotional highs and lows</p>
+                    <p><strong>PTSD:</strong> Difficulty recovering after experiencing or witnessing a traumatic event
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>📊 Important Facts</h3>
+                    <ul>
+                        <li>1 in 4 people will experience a mental health problem each year</li>
+                        <li>Mental health conditions are treatable - recovery is possible</li>
+                        <li>Early intervention leads to better outcomes</li>
+                        <li>Mental health is just as important as physical health</li>
+                        <li>Most people with mental health problems can get better</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🌈 Breaking the Stigma</h3>
+                    <p>Mental health conditions are real medical conditions, not character flaws or weaknesses. Talking
+                        openly about mental health helps reduce stigma and encourages people to seek help.</p>
+                    <p style="margin-top: 1rem;"><strong>Remember:</strong> It's okay to not be okay, and it's okay to
+                        ask for help.</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 2rem;">
+                <h3>💡 Mental Health vs. Mental Illness</h3>
+                <p>Everyone has mental health, just like everyone has physical health. Mental health exists on a
+                    spectrum - you can have good mental health while managing a mental illness, or struggle with your
+                    mental health without having a diagnosed condition.</p>
+            </div>
+        </div>
+
+        <!-- Signs Section -->
+        <div id="signs" class="content-section">
+            <h2>Warning Signs to Watch For</h2>
+            <p style="margin-bottom: 2rem;">If you or someone you know is experiencing these signs, it may be time to
+                seek professional help:</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>😔 Emotional Symptoms</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>✓ Persistent sadness or feelings of emptiness</li>
+                        <li>✓ Excessive worry or fear</li>
+                        <li>✓ Extreme mood swings</li>
+                        <li>✓ Irritability or anger</li>
+                        <li>✓ Feelings of hopelessness or worthlessness</li>
+                        <li>✓ Difficulty concentrating</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🚶 Behavioral Changes</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>✓ Withdrawal from friends and family</li>
+                        <li>✓ Loss of interest in activities once enjoyed</li>
+                        <li>✓ Changes in sleep patterns (too much or too little)</li>
+                        <li>✓ Changes in appetite or weight</li>
+                        <li>✓ Decreased performance at work or school</li>
+                        <li>✓ Increased use of alcohol or drugs</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🏥 Physical Symptoms</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>✓ Unexplained aches and pains</li>
+                        <li>✓ Low energy or fatigue</li>
+                        <li>✓ Digestive problems</li>
+                        <li>✓ Headaches</li>
+                        <li>✓ Changes in sex drive</li>
+                        <li>✓ Unexplained physical complaints</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emergency-box" style="margin-top: 2rem;">
+                <h3>⚠️ When to Seek Immediate Help</h3>
+                <p><strong>Call emergency services (911) or go to the nearest emergency room if you or someone you
+                        know:</strong></p>
+                <ul>
+                    <li>Has thoughts of suicide or self-harm</li>
+                    <li>Has plans to hurt themselves or others</li>
+                    <li>Is experiencing psychosis (hearing voices, seeing things that aren't there)</li>
+                    <li>Is unable to care for themselves</li>
+                    <li>Is in immediate danger</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <div id="tips" class="content-section">
+            <h2>Self-Care Tips for Better Mental Health</h2>
+            <p style="margin-bottom: 1.5rem;">Taking care of your mental health is an ongoing process. Here are
+                evidence-based strategies to improve and maintain your wellbeing:</p>
+
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <h4>💪 Regular Exercise</h4>
+                    <p>Aim for 30 minutes of physical activity most days. Exercise releases endorphins and improves
+                        mood.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>😴 Prioritize Sleep</h4>
+                    <p>Get 7-9 hours of quality sleep. Maintain a consistent sleep schedule and create a relaxing
+                        bedtime routine.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🥗 Eat Nutritiously</h4>
+                    <p>A balanced diet supports brain health. Limit caffeine, alcohol, and processed foods.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🧘 Practice Mindfulness</h4>
+                    <p>Meditation, deep breathing, and yoga can reduce stress and improve emotional regulation.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>👥 Stay Connected</h4>
+                    <p>Maintain relationships with friends and family. Social connections are vital for mental health.
+                    </p>
+                </div>
+                <div class="tip-item">
+                    <h4>🎨 Engage in Hobbies</h4>
+                    <p>Make time for activities you enjoy. Creative pursuits can be therapeutic and fulfilling.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>📝 Journal Regularly</h4>
+                    <p>Writing about your thoughts and feelings can help process emotions and reduce stress.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🌳 Spend Time in Nature</h4>
+                    <p>Being outdoors can reduce anxiety and improve mood. Even short walks help.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>⏰ Set Boundaries</h4>
+                    <p>Learn to say no. Protect your time and energy from overcommitment.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🎯 Set Realistic Goals</h4>
+                    <p>Break large tasks into smaller steps. Celebrate small achievements.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>📱 Limit Screen Time</h4>
+                    <p>Reduce social media use if it negatively affects your mood. Take regular digital breaks.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🤗 Practice Self-Compassion</h4>
+                    <p>Treat yourself with kindness. Everyone makes mistakes - be gentle with yourself.</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 2rem;">
+                <h3>🗣️ Talk About It</h3>
+                <p style="line-height: 1.8;">
+                    If you're struggling, reach out to someone you trust - a friend, family member, teacher, or
+                    counselor.
+                    Professional help is available through therapists, psychologists, psychiatrists, and counselors.
+                    Many employers offer Employee Assistance Programs (EAP) that provide free, confidential counseling.
+                </p>
+                <p style="margin-top: 1rem; font-weight: bold;">
+                    Asking for help is not a sign of weakness - it's a courageous step toward healing.
+                </p>
+            </div>
+        </div>
+
+        <!-- Myths Section -->
+        <div id="myths" class="content-section">
+            <h2>Common Myths & Facts About Mental Health</h2>
+            <p style="margin-bottom: 2rem;">Let's debunk some common misconceptions about mental health:</p>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>Mental health problems are rare.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>1 in 4 people will experience a mental health problem each year. Mental health challenges are
+                        common.</p>
+                </div>
+            </div>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>People with mental illness are violent or dangerous.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>People with mental health conditions are far more likely to be victims of violence than
+                        perpetrators. Most are not violent.</p>
+                </div>
+            </div>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>Mental health problems are a sign of weakness.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>Mental health conditions are medical conditions, not character flaws. They have biological,
+                        psychological, and social factors.</p>
+                </div>
+            </div>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>Therapy is only for people with serious problems.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>Therapy can benefit anyone. It's a tool for personal growth, managing stress, and improving
+                        relationships.</p>
+                </div>
+            </div>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>You can just "snap out of" depression.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>Depression is a real medical condition that requires proper treatment. Willpower alone is not
+                        enough.</p>
+                </div>
+            </div>
+
+            <div class="myth-fact">
+                <div class="myth">
+                    <h4>❌ MYTH</h4>
+                    <p>Medication is the only treatment for mental illness.</p>
+                </div>
+                <div class="fact">
+                    <h4>✅ FACT</h4>
+                    <p>Treatment varies by individual. Options include therapy, medication, lifestyle changes, or a
+                        combination of approaches.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resources Section -->
+        <div id="resources" class="content-section">
+            <h2>Resources & Help</h2>
+
+            <h3 style="color: #764ba2; margin-top: 2rem;">Crisis Helplines</h3>
+            <ul class="resource-list">
+                <li><strong>988 Suicide & Crisis Lifeline (US):</strong> Call or text 988 - Available 24/7</li>
+                <li><strong>Crisis Text Line:</strong> Text HOME to 741741 - Free, 24/7 support</li>
+                <li><strong>SAMHSA National Helpline:</strong> 1-800-662-4357 - Free, confidential, 24/7</li>
+                <li><strong>Veterans Crisis Line:</strong> Call 988 and press 1, or text 838255</li>
+                <li><strong>Trevor Project (LGBTQ Youth):</strong> 1-866-488-7386 or text START to 678678</li>
+                <li><strong>Trans Lifeline:</strong> 1-877-565-8860</li>
+            </ul>
+
+            <h3 style="color: #764ba2; margin-top: 2rem;">Mental Health Organizations</h3>
+            <ul class="resource-list">
+                <li><strong>National Alliance on Mental Illness (NAMI):</strong> 1-800-950-6264 | www.nami.org</li>
+                <li><strong>Mental Health America:</strong> www.mhanational.org</li>
+                <li><strong>Anxiety and Depression Association of America:</strong> www.adaa.org</li>
+                <li><strong>National Institute of Mental Health:</strong> www.nimh.nih.gov</li>
+            </ul>
+
+            <h3 style="color: #764ba2; margin-top: 2rem;">Online Therapy & Support</h3>
+            <ul class="resource-list">
+                <li><strong>BetterHelp:</strong> Online counseling with licensed therapists</li>
+                <li><strong>Talkspace:</strong> Text-based therapy and video sessions</li>
+                <li><strong>7 Cups:</strong> Free emotional support and online therapy</li>
+                <li><strong>NAMI Support Groups:</strong> Free peer support groups nationwide</li>
+            </ul>
+
+            <h3 style="color: #764ba2; margin-top: 2rem;">Apps for Mental Health</h3>
+            <ul class="resource-list">
+                <li><strong>Headspace:</strong> Meditation and mindfulness</li>
+                <li><strong>Calm:</strong> Sleep, meditation, and relaxation</li>
+                <li><strong>Moodpath:</strong> Mental health assessment and tracking</li>
+                <li><strong>Sanvello:</strong> Tools for stress, anxiety, and depression</li>
+            </ul>
+
+            <h3 style="color: #764ba2; margin-top: 2rem;">International Resources</h3>
+            <ul class="resource-list">
+                <li><strong>International Association for Suicide Prevention:</strong>
+                    www.iasp.info/resources/Crisis_Centres/</li>
+                <li><strong>Befrienders Worldwide:</strong> www.befrienders.org</li>
+                <li>Find helplines for your country at findahelpline.com</li>
+            </ul>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz" class="content-section">
+            <h2>Mental Health Self-Assessment Quiz</h2>
+            <p>This brief quiz can help you reflect on your mental health. <strong>Note:</strong> This is not a
+                diagnostic tool. If you're concerned about your mental health, please consult a healthcare professional.
+            </p>
+
+            <div class="quiz-container">
+                <div class="quiz-question">
+                    <h4>1. How often do you get adequate sleep (7-9 hours)?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="3"> Most nights (5-7 nights per week)
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="2"> Sometimes (3-4 nights per week)
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="1"> Rarely (1-2 nights per week)
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="0"> Almost never
+                        </label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>2. Do you talk to someone about your feelings when you're struggling?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="3"> Yes, regularly
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="2"> Sometimes
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="1"> Rarely
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="0"> No, I keep everything inside
+                        </label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>3. How often do you engage in physical exercise?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="3"> 3+ times per week
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="2"> 1-2 times per week
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="1"> Less than once a week
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="0"> Rarely or never
+                        </label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>4. How often do you feel overwhelmed or stressed?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="0"> Most of the time
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="1"> Often
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="2"> Sometimes
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="3"> Rarely
+                        </label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>5. Do you make time for activities you enjoy?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="3"> Yes, regularly
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="2"> Sometimes
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="1"> Rarely
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="0"> No, I don't have time
+                        </label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h4>6. How would you rate your overall life satisfaction?</h4>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="3"> Very satisfied
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="2"> Somewhat satisfied
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="1"> Somewhat dissatisfied
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="0"> Very dissatisfied
+                        </label>
+                    </div>
+                </div>
+
+                <button class="submit-btn" onclick="calculateQuiz()">Get Your Results</button>
+
+                <div id="quiz-result" class="result"></div>
+            </div>
+        </div>
+
+        <footer>
+            <h3>Remember: You Are Not Alone</h3>
+            <p style="font-size: 1.1rem; margin: 1rem 0;">
+                Help is available. Recovery is possible. Your mental health matters.
+            </p>
+            <p style="color: #666; margin-top: 1rem;">
+                © 2026 Mental Health Awareness
+            </p>
+            <p style="color: #666; font-size: 0.9rem; margin-top: 0.5rem;">
+                This website provides information and resources but is not a substitute for professional medical advice,
+                diagnosis, or treatment.
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+
+            // Add active class to clicked button
+            event.target.classList.add('active');
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function calculateQuiz() {
+            let total = 0;
+            const questions = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6'];
+            let allAnswered = true;
+
+            questions.forEach(q => {
+                const answer = document.querySelector(`input[name="${q}"]:checked`);
+                if (answer) {
+                    total += parseInt(answer.value);
+                } else {
+                    allAnswered = false;
+                }
+            });
+
+            const resultDiv = document.getElementById('quiz-result');
+
+            if (!allAnswered) {
+                resultDiv.style.display = 'block';
+                resultDiv.style.background = '#fff3cd';
+                resultDiv.style.borderColor = '#ffc107';
+                resultDiv.innerHTML = '<h3>⚠️ Please Answer All Questions</h3><p>Make sure you\'ve selected an answer for each question to get your results.</p>';
+                return;
+            }
+
+            let message = '';
+            let color = '';
+
+            if (total >= 15) {
+                color = '#d4edda';
+                message = `<h3>🌟 Excellent! Keep It Up!</h3>
+                          <p><strong>Your score: ${total}/18</strong></p>
+                          <p>Your mental health habits seem to be strong! You're doing a great job taking care of yourself. Continue with these positive practices:</p>
+                          <ul>
+                            <li>Maintain your sleep schedule</li>
+                            <li>Keep exercising regularly</li>
+                            <li>Continue staying connected with others</li>
+                            <li>Keep making time for activities you enjoy</li>
+                          </ul>
+                          <p>Remember to check in with yourself regularly and don't hesitate to seek support if things change.</p>`;
+            } else if (total >= 10) {
+                color = '#fff3cd';
+                message = `<h3>⚠️ Good, But Room for Improvement</h3>
+                          <p><strong>Your score: ${total}/18</strong></p>
+                          <p>You're doing some things well, but there's room to strengthen your mental health practices. Consider:</p>
+                          <ul>
+                            <li>Improving your sleep routine</li>
+                            <li>Adding more physical activity to your week</li>
+                            <li>Making more time for hobbies and relaxation</li>
+                            <li>Reaching out to friends or family more often</li>
+                          </ul>
+                          <p>Small changes can make a big difference. Pick one area to focus on this week.</p>`;
+            } else {
+                color = '#f8d7da';
+                message = `<h3>💙 It's Time to Prioritize Your Mental Health</h3>
+                          <p><strong>Your score: ${total}/18</strong></p>
+                          <p>Your responses suggest you may be struggling with your mental health. This is nothing to be ashamed of - many people go through difficult times.</p>
+                          <p><strong>We encourage you to:</strong></p>
+                          <ul>
+                            <li>Talk to someone you trust about how you're feeling</li>
+                            <li>Consider reaching out to a mental health professional</li>
+                            <li>Call a helpline if you need immediate support</li>
+                            <li>Start with small self-care steps (better sleep, short walks, talking to a friend)</li>
+                          </ul>
+                          <p style="margin-top: 1rem;"><strong>Crisis Support:</strong></p>
+                          <ul>
+                            <li>📞 988 Suicide & Crisis Lifeline: Call or text 988</li>
+                            <li>📞 Crisis Text Line: Text HOME to 741741</li>
+                          </ul>
+                          <p style="margin-top: 1rem; font-weight: bold;">Remember: Seeking help is a sign of strength. You deserve support.</p>`;
+            }
+
+            resultDiv.style.display = 'block';
+            resultDiv.style.background = color;
+            resultDiv.innerHTML = message;
+            resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+
+</html>
